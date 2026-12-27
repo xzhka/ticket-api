@@ -109,3 +109,7 @@ def add_comment(ticket_id: int, comment: CommentIn):
             ).fetchone()
     except psycopg.errors.ForeignKeyViolation:
         raise HTTPException(404, "Ticket not found")
+
+@app.get("/")
+def root():
+    return {"status": "ok", "service": "ticket-api"}
