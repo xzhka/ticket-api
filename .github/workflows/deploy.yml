@@ -23,4 +23,4 @@
           with:
             containerAppName: ticket-api
             resourceGroup: rg-ticket-lab
-            image: acrticketlab.azurecr.io/ticket-api:${{ github.sha }}
+            imageToDeploy: acrticketlab.azurecr.io/ticket-api:${{ github.sha }}
