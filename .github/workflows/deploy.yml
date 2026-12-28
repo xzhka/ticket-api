@@ -1,7 +1,7 @@
   name: "deploy ticket-api"
   on:
     push:
-      branches: [ day4-cd ]
+      branches: [ actions ]
   jobs:
     deploy:
       runs-on: ubuntu-latest
