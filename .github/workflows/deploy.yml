@@ -1,7 +1,7 @@
-name: "deploy ticket-api"
+  name: "deploy ticket-api"
   on:
     push:
-      branches: [main]
+      branches: [ main ]
   jobs:
     deploy:
       runs-on: ubuntu-latest
