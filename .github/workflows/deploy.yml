@@ -1,4 +1,4 @@
-name: deploy ticket-api
+name: "deploy ticket-api"
   on:
     push:
       branches: [main]
