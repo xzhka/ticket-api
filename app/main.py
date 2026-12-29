@@ -3,6 +3,8 @@ import psycopg
 from psycopg.rows import dict_row
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
+from azure.monitor.opentelemetry import configure_azure_monitor
+from opentelemetry.instrumentation.fastapi import FastAPIInstrumentor
 
 DB_URL = os.environ.get(
     "DATABASE_URL", "postgresql://postgres:password@localhost:5432/tickets"
@@ -11,6 +13,10 @@ ALLOWED_STATUSES = {"open", "in_progress", "closed"}
 
 app = FastAPI(title="Support Ticket API")
 
+configure_azure_monitor(
+    connection_string=os.environ.get("APPLICATIONINSIGHTS_CONNECTION_STRING", "")
+)
+FastAPIInstrumentor.instrument_app(app)
 
 def get_conn():
     return psycopg.connect(DB_URL, row_factory=dict_row)

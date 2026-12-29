@@ -1,3 +1,5 @@
 fastapi
 uvicorn
 psycopg[binary]
+azure-monitor-opentelemetry
+opentelemetry-instrumentation-fastapi
