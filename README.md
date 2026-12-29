@@ -155,9 +155,9 @@ The API is instrumented with OpenTelemetry and sends telemetry to Azure Applicat
 
 | View | What it shows | Screenshot |
 |---|---|---|
-| Performance | Request duration, server time, slowest endpoints | ![Performance](docs/screenshots/performance.png) |
-| Failures | Failed requests, exceptions, dependency failures | ![Failures](docs/screenshots/failures.png) |
-| Live Metrics | Real-time request rate, failure rate, duration | ![Live Metrics](docs/screenshots/live-metrics.png) |
+| Performance | Request duration, server time, slowest endpoints | ![Performance](docs/performance.png) |
+| Failures | Failed requests, exceptions, dependency failures | ![Failures](docs/failures.png) |
+| Live Metrics | Real-time request rate, failure rate, duration | ![Live Metrics](docs/live-metrics.png) |
 
 *Add screenshots under docs/screenshots/ after generating traffic against the live endpoint.*
 
